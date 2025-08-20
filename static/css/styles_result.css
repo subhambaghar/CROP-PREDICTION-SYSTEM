@@ -1,0 +1,116 @@
+/* General Styles */
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('/static/images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #fff;
+    height: 100%;
+}
+
+/* Result Container */
+.result-container {
+    background: rgba(0, 0, 0, 0.7); /* Semi-transparent background for contrast */
+    padding: 30px;
+    height: 500px;
+    width: 500px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 900px;
+    width: 90%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Title and Prediction Text */
+.result-container h1 {
+    font-size: 58px;
+    color: #f4a261;
+    margin-bottom: 15px;
+}
+
+.result-container p {
+    font-size: 32px;
+    color: #ddd;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+.result-container strong {
+    font-weight: bold;
+    color: #f4a261;
+}
+
+/* Button Styling */
+.result-container a {
+    color: #f4a261;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.result-container a:hover {
+    text-decoration: underline;
+}
+
+/* Back to Home Button */
+.result-container .btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin-top: 25px;
+    background-color: #f4a261;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-transform: uppercase;
+    font-size: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.result-container .btn:hover {
+    background-color: #e76f51;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .result-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .result-container h1 {
+        font-size: 36px;
+    }
+
+    .result-container p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .result-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .result-container h1 {
+        font-size: 28px;
+    }
+
+    .result-container p {
+        font-size: 14px;
+    }
+
+    .result-container .btn {
+        font-size: 14px;
+    }
+}

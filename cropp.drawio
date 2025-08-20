@@ -1,0 +1,67 @@
+<mxfile host="65bd71144e">
+    <diagram id="uZogn489KvXQpojKBrwk" name="Page-1">
+        <mxGraphModel dx="1095" dy="684" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="20" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="2" target="13" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="&lt;font face=&quot;Times New Roman&quot;&gt;DATA PREPROCESSING&lt;br&gt;[Cleaning, Remove Null values, Test and Train, etc]&lt;/font&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="310" y="170" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="8" target="11" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="DATASET COLLECTION" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;rounded=1;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="30" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="11" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="Load External Dataset" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=Times New Roman;shadow=0;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="110" width="280" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="END" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;rounded=1;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="700" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="13" target="28" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="ML Algorithms / Classification Techniques&amp;nbsp;&lt;br&gt;&lt;ul&gt;&lt;li style=&quot;text-align: left;&quot;&gt;K-NN Algorithm&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Decision Tree&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Logistic Regression&lt;/li&gt;&lt;li style=&quot;text-align: left;&quot;&gt;Random Forest Algorithm&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;rounded=0;fontFamily=Times New Roman;shadow=0;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="245" y="260" width="330" height="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="38" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.934;entryY=-0.012;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="14" target="30" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="&lt;font face=&quot;Times New Roman&quot;&gt;DATA - N , P , K, pH, Humidity,&lt;br&gt;Temperature, Rainfall&lt;br&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="627" y="460" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" value="" style="edgeStyle=none;html=1;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="21" target="12" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="&lt;font face=&quot;Times New Roman&quot;&gt;PRDICTED CROP&lt;/font&gt;" style="whiteSpace=wrap;html=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="310" y="615" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="" style="edgeStyle=none;html=1;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="28" target="30" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="&lt;font face=&quot;Times New Roman&quot;&gt;Train And Testing&amp;nbsp;&lt;/font&gt;" style="whiteSpace=wrap;html=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="310" y="440" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="36" value="" style="edgeStyle=none;html=1;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="30" target="21" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="&lt;font face=&quot;Times New Roman&quot;&gt;Random Forest Algorithm (Based on Ml Model)&lt;/font&gt;" style="whiteSpace=wrap;html=1;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="235" y="540" width="350" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="" style="edgeStyle=none;html=1;fontFamily=Times New Roman;elbow=vertical;" parent="1" source="32" target="14" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="New Crop Data" style="whiteSpace=wrap;html=1;fontFamily=Times New Roman;rounded=1;" parent="1" vertex="1">
+                    <mxGeometry x="662" y="560" width="130" height="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

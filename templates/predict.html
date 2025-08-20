@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Prediction</title>
+    <link rel="stylesheet" href="/static/css/styles_predict.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="info-section">
+            <h1>Crop Prediction</h1>
+            <p>
+                Get Crop Predicted based on your soil, weather conditions, and other parameters!
+            </p>
+            <img src="/static/images/orange.jpg" alt="crops" height="300" width="512">
+        </div>
+        <div class="form-section">
+            <h2>Fill the Form</h2>
+            <form action="/predict" method="POST">
+                <label for="N">Nitrogen (N):</label>
+                <input type="text" id="N" name="N" required><br><br>
+
+                <label for="P">Phosphorous (P):</label>
+                <input type="text" id="P" name="P" required><br><br>
+
+                <label for="K">Potassium (K):</label>
+                <input type="text" id="K" name="K" required><br><br>
+
+                <label for="temperature">Temperature (°C):</label>
+                <input type="text" id="temperature" name="temperature" required><br><br>
+
+                <label for="humidity">Humidity (%):</label>
+                <input type="text" id="humidity" name="humidity" required><br><br>
+
+                <label for="ph">pH value:</label>
+                <input type="text" id="ph" name="ph" required><br><br>
+
+                <label for="rainfall">Rainfall (mm):</label>
+                <input type="text" id="rainfall" name="rainfall" required><br><br>
+
+                <input type="submit" value="Predict Crop">
+            </form>
+        </div>
+    </div>
+</body>
+</html>
